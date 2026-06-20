@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.log
+.env
+.venv/
+venv/
+
+# Generated outputs
+examples/fix/final-version-3/*/round_*/
+examples/fix/final-version-3/*/final_result/
+examples/fix/final-version-3/*/code/
+examples/fix/final-version-3/*/*.png
+
+# Local datasets and binaries are large; commit intentionally or use Git LFS.
+data/
+blender/
